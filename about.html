@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About — Viewpoint Advisory</title>
+<meta name="description" content="Mei Huang founded Viewpoint Advisory after twenty years across industry, government, and investment in energy and clean technology. Learn about her cross-border experience between Canada and Asia." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#002855;--navy-dark:#001A3D;--gold:#C6973F;--gold-light:#D4A85A;--white:#FFFFFF;--offwhite:#F4F4F4;--gray:#333333;--gray-light:#666666;--font-heading:'Playfair Display',Georgia,serif;--font-body:'Lato','Inter',-apple-system,sans-serif;--max-width:1200px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);font-size:17px;line-height:1.7;color:var(--gray);background:var(--white);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.eyebrow{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:inline-block}
+.h-display{font-family:var(--font-heading);font-weight:600;font-size:clamp(40px,5.5vw,64px);line-height:1.1;letter-spacing:-0.005em}
+.h-section{font-family:var(--font-heading);font-weight:500;font-size:clamp(32px,3.8vw,44px);line-height:1.2;letter-spacing:-0.005em}
+.h-card{font-family:var(--font-heading);font-weight:500;font-size:22px;line-height:1.3}
+.btn-primary{display:inline-block;background:var(--gold);color:var(--white);font-family:var(--font-body);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:16px 36px;border:none;border-radius:2px;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;text-decoration:none}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-1px);box-shadow:0 8px 20px rgba(198,151,63,0.35)}
+.btn-secondary{display:inline-block;background:transparent;color:var(--white);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:15px 35px;border:2px solid rgba(255,255,255,0.6);border-radius:2px;transition:all .2s ease;text-decoration:none}
+.btn-secondary:hover{border-color:var(--white);background:rgba(255,255,255,0.08)}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--navy);padding:18px 48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(198,151,63,0.18);transition:padding .3s ease}
+nav.scrolled{padding:12px 48px;background:rgba(0,40,85,0.96);backdrop-filter:blur(8px)}
+.brand{display:flex;align-items:baseline;gap:10px;color:var(--white)}
+.brand-mark{font-family:var(--font-heading);font-weight:600;font-size:22px;color:var(--white)}
+.nav-links{display:flex;align-items:center;gap:36px}
+.nav-links a{font-family:var(--font-body);font-weight:700;font-size:11.5px;letter-spacing:2.2px;text-transform:uppercase;color:rgba(255,255,255,0.85);transition:color .2s ease}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a.active{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--white)!important;padding:11px 22px;border-radius:2px;font-weight:700;font-size:11px}
+.nav-cta:hover{background:var(--gold-light)}
+
+/* HERO — page hero (smaller than home) */
+.page-hero{background:var(--navy);color:var(--white);padding:170px 48px 90px 48px;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 30%,rgba(198,151,63,0.10) 0%,transparent 60%);pointer-events:none}
+.page-hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at 70% 60%,rgba(0,0,0,1) 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 60%,rgba(0,0,0,1) 0%,transparent 70%);pointer-events:none}
+.page-hero-inner{max-width:var(--max-width);margin:0 auto;position:relative;z-index:2}
+.page-hero h1{color:var(--white);max-width:880px;margin-bottom:28px}
+.page-hero h1 em{font-style:italic;color:var(--gold);font-weight:500}
+.page-hero p{max-width:680px;color:rgba(255,255,255,0.82);font-size:18px;line-height:1.65;font-weight:300}
+.hero-rule{display:inline-block;width:48px;height:2px;background:var(--gold);margin-bottom:24px;vertical-align:middle}
+
+/* PROFILE */
+.profile{background:var(--white);padding:96px 48px}
+.profile-inner{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:80px;align-items:start}
+.profile-text h2{color:var(--navy);margin-bottom:24px}
+.profile-text p{font-size:17px;line-height:1.8;color:var(--gray);margin-bottom:18px}
+.profile-text p:last-child{margin-bottom:0}
+.profile-text strong{color:var(--navy);font-weight:700}
+.profile-card{background:var(--offwhite);padding:36px 36px;border-top:3px solid var(--gold);position:sticky;top:120px}
+.profile-card h4{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.profile-card .name{font-family:var(--font-heading);font-weight:600;font-size:30px;color:var(--navy);line-height:1.15;margin-bottom:6px}
+.profile-card .role{font-size:14px;color:var(--gray-light);font-weight:400;margin-bottom:24px}
+.profile-card .meta-list{list-style:none;padding-top:18px;border-top:1px solid rgba(0,0,40,0.1)}
+.profile-card .meta-list li{padding:9px 0;font-size:14px;color:var(--gray);display:grid;grid-template-columns:90px 1fr;gap:14px}
+.profile-card .meta-list li span{font-family:var(--font-body);font-weight:700;font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold-light);align-self:center}
+
+/* CAREER TIMELINE */
+.timeline{background:var(--offwhite);padding:96px 48px}
+.timeline-inner{max-width:var(--max-width);margin:0 auto}
+.timeline-head{text-align:center;max-width:720px;margin:0 auto 64px auto}
+.timeline-head h2{color:var(--navy);margin-bottom:18px}
+.timeline-head p{font-size:17px;color:var(--gray);line-height:1.7;font-weight:300}
+.timeline-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.timeline-card{background:var(--white);padding:36px 32px;border-top:3px solid var(--gold);transition:transform .25s ease,box-shadow .25s ease;box-shadow:0 4px 20px rgba(0,0,30,0.05);height:100%}
+.timeline-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,30,0.10)}
+.timeline-num{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+.timeline-card h3{color:var(--navy);font-family:var(--font-heading);font-weight:500;font-size:22px;margin-bottom:14px;line-height:1.3}
+.timeline-card p{font-size:14.5px;line-height:1.7;color:var(--gray);margin-bottom:18px}
+.timeline-tags{display:flex;flex-wrap:wrap;gap:6px;padding-top:16px;border-top:1px solid rgba(0,0,40,0.08)}
+.timeline-tags span{font-size:10.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);padding:5px 10px;border:1px solid rgba(198,151,63,0.4);border-radius:2px}
+
+/* APPROACH */
+.approach{background:var(--white);padding:96px 48px}
+.approach-inner{max-width:var(--max-width);margin:0 auto}
+.approach-head{text-align:center;max-width:760px;margin:0 auto 64px auto}
+.approach-head h2{color:var(--navy);margin-bottom:18px}
+.approach-head p{font-size:17px;color:var(--gray);line-height:1.7;font-weight:300}
+.approach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:48px}
+.approach-card{padding:36px 0;border-top:2px solid var(--navy);position:relative}
+.approach-card::before{content:'';position:absolute;top:-2px;left:0;width:48px;height:2px;background:var(--gold)}
+.approach-card .num{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:16px;display:block}
+.approach-card h3{font-family:var(--font-heading);font-weight:500;font-size:22px;color:var(--navy);margin-bottom:14px;line-height:1.3}
+.approach-card p{font-size:15.5px;line-height:1.75;color:var(--gray);margin:0}
+
+/* CTA */
+.cta-band{background:var(--navy);color:var(--white);padding:120px 48px;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center bottom,rgba(198,151,63,0.18) 0%,transparent 50%);pointer-events:none}
+.cta-inner{max-width:760px;margin:0 auto;position:relative;z-index:2}
+.cta-band h2{color:var(--white);margin-bottom:20px}
+.cta-band h2 em{font-style:italic;color:var(--gold);font-weight:500}
+.cta-band p{color:rgba(255,255,255,0.78);font-size:18px;line-height:1.6;font-weight:300;margin-bottom:40px;max-width:560px;margin-left:auto;margin-right:auto}
+.cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{background:var(--navy-dark);color:rgba(255,255,255,0.65);padding:64px 48px 32px 48px;border-top:3px solid var(--gold)}
+.footer-inner{max-width:var(--max-width);margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.footer-brand{color:var(--white)}
+.footer-brand .brand-mark{display:block;margin-bottom:8px}
+.brand-tag{display:block;font-family:var(--font-body);font-weight:700;font-size:9.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.footer-tag{color:rgba(255,255,255,0.55);font-size:14px;line-height:1.65;max-width:340px;margin-top:18px;font-weight:300}
+.footer-col h5{font-family:var(--font-body);font-weight:700;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.footer-col a{color:rgba(255,255,255,0.75);font-size:14px;transition:color .2s ease}
+.footer-col a:hover{color:var(--gold)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:28px;flex-wrap:wrap;gap:16px;color:rgba(255,255,255,0.4);font-size:12px}
+.footer-bottom .lang{display:flex;gap:18px}
+.footer-bottom .lang a{color:rgba(255,255,255,0.6)}
+.footer-bottom .lang a.active{color:var(--gold)}
+
+@keyframes revealFallback{to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(28px);animation:revealFallback 1s cubic-bezier(0.16,1,0.3,1) 0.5s forwards;transition:opacity .9s cubic-bezier(0.16,1,0.3,1),transform .9s cubic-bezier(0.16,1,0.3,1)}
+.reveal.revealed{opacity:1;transform:translateY(0);animation:none}
+.reveal.delay-1{animation-delay:.65s;transition-delay:.1s}
+.reveal.delay-2{animation-delay:.8s;transition-delay:.2s}
+
+@media (max-width:1024px){
+nav,.page-hero,.profile,.timeline,.approach,.cta-band,footer{padding-left:32px;padding-right:32px}
+nav.scrolled{padding-left:32px;padding-right:32px}
+.page-hero{padding-top:140px;padding-bottom:70px}
+.profile-inner{grid-template-columns:1fr;gap:48px}
+.profile-card{position:static}
+.timeline-grid{grid-template-columns:1fr;gap:24px}
+.approach-grid{grid-template-columns:1fr;gap:32px}
+.footer-top{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media (max-width:640px){
+nav{padding:14px 22px}
+nav.scrolled{padding:10px 22px}
+.nav-links a:not(.nav-cta){display:none}
+.nav-links{gap:18px}
+.page-hero,.profile,.timeline,.approach,.cta-band{padding-left:22px;padding-right:22px}
+.page-hero{padding-top:120px;padding-bottom:60px}
+.profile,.timeline,.approach,.cta-band{padding-top:64px;padding-bottom:64px}
+footer{padding:48px 22px 24px 22px}
+.footer-top{grid-template-columns:1fr;gap:32px}
+.footer-bottom{flex-direction:column;align-items:flex-start}
+.cta-actions{flex-direction:column;align-items:stretch}
+.btn-primary,.btn-secondary{text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="brand"><span class="brand-mark">Viewpoint Advisory</span></a>
+  <div class="nav-links">
+    <a href="about.html" class="active">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="nav-cta">Book a call</a>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <span class="eyebrow reveal" style="color:var(--gold)">About the firm</span>
+    <h1 class="h-display reveal delay-1"><span class="hero-rule"></span><br/>Twenty years of <em>cross-border insight,</em><br/>distilled into one practice.</h1>
+    <p class="reveal delay-2">Viewpoint Advisory was founded by Mei Huang to bring institutional-grade strategy and execution to growth-stage companies expanding between Canada and Asia.</p>
+  </div>
+</section>
+
+<section class="profile">
+  <div class="profile-inner">
+    <div class="profile-text reveal">
+      <span class="eyebrow">Founder</span>
+      <h2 class="h-section">Mei Huang.</h2>
+      <p>Mei founded Viewpoint Advisory in response to a pattern she watched repeat for two decades: ambitious companies entering new markets with strong strategic theses but without the operating relationships, policy literacy, or execution discipline to convert opportunity into closed deals.</p>
+      <p>Her career spans <strong>industry, government, and investment</strong> — three vantage points that, taken together, give her unusually complete sightlines into how cross-border deals actually move. In Canada, she has worked across federal and provincial channels in energy and clean technology. In Asia, she has supported corporate strategy, project finance, and partnership development at the multi-billion-dollar scale.</p>
+      <p>The thesis behind Viewpoint is that <strong>strategy and execution are not separate engagements</strong>. The same advisor who helps you understand a market should also be the one introducing you to its customers, partners, and capital. That's what twenty years of operating across borders allows — and what most boutique advisories can't credibly offer.</p>
+      <p>Mei holds an MBA, has completed CFA Level 1, and works fluently in <strong>English, Mandarin, and Japanese</strong>. She is based in Canada and travels frequently across Asia for client engagements and speaking commitments.</p>
+    </div>
+
+    <aside class="profile-card reveal delay-1">
+      <h4>Founder &amp; Principal Advisor</h4>
+      <div class="name">Mei Huang</div>
+      <div class="role">Founder &amp; Principal Advisor, Viewpoint Advisory</div>
+      <ul class="meta-list">
+        <li><span>Based</span>Canada · Active across Asia</li>
+        <li><span>Sectors</span>Energy · Clean Tech</li>
+        <li><span>Languages</span>EN · 中文 · 日本語</li>
+        <li><span>Education</span>MBA · CFA Level 1</li>
+        <li><span>Network</span>Canada · Pan-Asia</li>
+        <li><span>Email</span>mei@viewpointadvisory.ca</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="timeline-inner">
+    <div class="timeline-head reveal">
+      <span class="eyebrow">Career background</span>
+      <h2 class="h-section">Three vantage points. One practice.</h2>
+      <p>Mei's career has moved sequentially across the three institutions that govern cross-border commerce — bringing operating depth that most advisors only have from one side of the table.</p>
+    </div>
+
+    <div class="timeline-grid">
+      <div class="timeline-card reveal">
+        <span class="timeline-num">/ 01 — Industry</span>
+        <h3>Operating roles in energy and clean technology.</h3>
+        <p>Strategic and commercial leadership inside companies advancing technology and infrastructure projects across Canada and Asia. Direct experience with the operating realities of cross-border deals — supply chains, joint ventures, and customer pipelines.</p>
+        <div class="timeline-tags">
+          <span>Energy</span><span>Clean Tech</span><span>Strategy</span>
+        </div>
+      </div>
+
+      <div class="timeline-card reveal delay-1">
+        <span class="timeline-num">/ 02 — Government</span>
+        <h3>Policy and trade roles bridging Canada and Asia.</h3>
+        <p>Worked inside Canadian federal and provincial channels supporting clean-tech and industrial trade. Built durable relationships with regulators, trade officials, and industry associations across both jurisdictions — the relationships that move policy-sensitive deals.</p>
+        <div class="timeline-tags">
+          <span>Trade</span><span>Policy</span><span>Government Affairs</span>
+        </div>
+      </div>
+
+      <div class="timeline-card reveal delay-2">
+        <span class="timeline-num">/ 03 — Investment</span>
+        <h3>Cross-border project finance and investment.</h3>
+        <p>Advised on multi-billion-dollar energy and infrastructure transactions spanning Canadian and Asian capital. Hands-on with deal structuring, investor coordination, and the milestone-driven execution that takes a signed term sheet to operational reality.</p>
+        <div class="timeline-tags">
+          <span>Capital</span><span>Project Finance</span><span>Execution</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="approach">
+  <div class="approach-inner">
+    <div class="approach-head reveal">
+      <span class="eyebrow">How Mei works</span>
+      <h2 class="h-section">A few principles, applied without exception.</h2>
+      <p>Every engagement at Viewpoint operates from the same operating principles. They are simple, but rigorously enforced — and they are why clients return.</p>
+    </div>
+
+    <div class="approach-grid">
+      <div class="approach-card reveal">
+        <span class="num">/ 01</span>
+        <h3>Decisions, not decks.</h3>
+        <p>Every engagement is scoped to deliver a specific, actionable decision — go / no-go, who to meet next, how to structure the deal. Materials exist to support decisions, not to perform thoroughness.</p>
+      </div>
+      <div class="approach-card reveal delay-1">
+        <span class="num">/ 02</span>
+        <h3>Operators talking to operators.</h3>
+        <p>Clients deal directly with Mei from first email through final delivery. There are no junior teams, no slide factories, and no relayed information. Engagements are intimate by design.</p>
+      </div>
+      <div class="approach-card reveal">
+        <span class="num">/ 03</span>
+        <h3>Strategy and execution, never separated.</h3>
+        <p>The advisor who diagnoses the market opportunity is the one who introduces customers, supports negotiations, and drives the project to closing. One throughline, one accountable person.</p>
+      </div>
+      <div class="approach-card reveal delay-1">
+        <span class="num">/ 04</span>
+        <h3>Confidential by default.</h3>
+        <p>All client work is treated as confidential. NDAs are standard for serious engagements, and Viewpoint maintains a deliberately small portfolio to ensure full attention and unconflicted advice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="cta-inner">
+    <span class="eyebrow reveal" style="color:var(--gold)">Get in touch</span>
+    <h2 class="h-section reveal delay-1">Ready to <em>have the conversation?</em></h2>
+    <p class="reveal delay-2">A brief, confidential call is the best way to evaluate fit. Send Mei a note about what you're working on and she will respond personally.</p>
+    <div class="cta-actions reveal delay-2">
+      <a href="mailto:mei@viewpointadvisory.ca?subject=Booking%20Inquiry" class="btn-primary">Book a call</a>
+      <a href="services.html" class="btn-secondary">View services</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">Viewpoint Advisory</span></a>
+        <span class="brand-tag">Cross-Border Strategy &amp; Execution</span>
+        <p class="footer-tag">Strategic advisory and execution for growth-stage CEOs expanding between Canada and Asia. Led by Mei Huang.</p>
+      </div>
+      <div class="footer-col"><h5>Firm</h5><ul><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Engage</h5><ul><li><a href="mailto:mei@viewpointadvisory.ca">Email</a></li><li><a href="https://www.linkedin.com/company/viewpoint-advisory/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="contact.html">Book a call</a></li></ul></div>
+      <div class="footer-col"><h5>Sectors</h5><ul><li>Energy</li><li>Clean Technology</li><li>Industrial Infrastructure</li><li>Cross-Border Investment</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Viewpoint Advisory · All rights reserved</span>
+      <div class="lang"><a href="about.html" class="active">English</a><a href="zh/about.html">中文</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+try{
+var nav=document.getElementById('nav');
+var onScroll=function(){if(window.scrollY>30)nav.classList.add('scrolled');else nav.classList.remove('scrolled');};
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+if('IntersectionObserver' in window){var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}});},{threshold:0.12});document.querySelectorAll('.reveal').forEach(function(el){observer.observe(el);});}else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('revealed');});}
+}catch(err){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('revealed');});}
+})();
+</script>
+</body>
+</html>
